@@ -1,0 +1,3 @@
+# Line endings: store and check out text files with LF (what Godot writes).
+# Later lines override this per pattern (LFS and binary files stay -text).
+* text=auto eol=lf
